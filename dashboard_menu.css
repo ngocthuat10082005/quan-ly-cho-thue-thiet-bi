@@ -1,0 +1,101 @@
+/* Giao diện menu dùng chung cho admin.php và nhanvien.php.
+   Đặt file này cùng cấp với hai file PHP trên và nạp sau CSS nội bộ. */
+.menu-grid,
+.function-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+.menu-grid .menu-card,
+.function-grid .menu-card,
+.menu-grid .function-card,
+.function-grid .function-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 205px;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, .055);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.menu-grid .menu-card:hover,
+.function-grid .menu-card:hover,
+.menu-grid .function-card:hover,
+.function-grid .function-card:hover {
+    transform: translateY(-3px);
+    border-color: #bfdbfe;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, .09);
+}
+
+.menu-grid .menu-card h3,
+.function-grid .menu-card h3,
+.menu-grid .function-card h3,
+.function-grid .function-card h3 {
+    margin: 0 0 10px;
+    color: #172b4d;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.menu-grid .menu-card p,
+.function-grid .menu-card p,
+.menu-grid .function-card p,
+.function-grid .function-card p {
+    flex: 1 1 auto;
+    margin: 0 0 20px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.menu-grid .menu-card .btn,
+.function-grid .menu-card .btn,
+.menu-grid .function-card .btn,
+.function-grid .function-card .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    width: auto;
+    min-height: 42px;
+    margin-top: auto;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #1769d2;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1.2;
+    box-shadow: none;
+}
+
+.menu-grid .menu-card .btn:hover,
+.function-grid .menu-card .btn:hover,
+.menu-grid .function-card .btn:hover,
+.function-grid .function-card .btn:hover {
+    background: #1255ad;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .menu-grid,
+    .function-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .menu-grid .menu-card,
+    .function-grid .menu-card,
+    .menu-grid .function-card,
+    .function-grid .function-card {
+        min-height: 0;
+        padding: 18px;
+    }
+}
